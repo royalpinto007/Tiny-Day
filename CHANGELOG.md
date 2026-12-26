@@ -8,6 +8,8 @@ All notable changes to Tiny Day are documented here. The format follows
 
 ### Fixed
 
+- Updated the Expo 57 patch set and build dependencies for compatibility and security fixes.
+
 - Free time on Today and the timeline now opens up when you complete a task, and it no longer reports a free slot that runs past bedtime.
 
 ### Documentation
